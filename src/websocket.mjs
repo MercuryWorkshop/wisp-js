@@ -31,6 +31,8 @@ export class AsyncWebSocket {
         if (!this.connected) reject();
         else this.data_queue.close();
       }
+      //an error event with no listener (e.g. an invalid frame) would end the process
+      this.ws.onerror = () => {};
       if (this.ws.readyState === this.ws.OPEN) {
         this.connected = true;
         resolve();
