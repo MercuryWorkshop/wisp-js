@@ -224,6 +224,8 @@ export class ServerConnection {
     (async () => {
       try {
         let ip_str = await lookup_ip(hostname);
+        if (this.streams[stream_id] !== stream) //closed during the lookup
+          return;
         let close_reason = filter.is_stream_allowed(this, type, hostname, port, ip_str);
         if (close_reason) {
           logging.warn(`(${this.conn_id}) refusing to create a stream to ${hostname}:${port}`);
