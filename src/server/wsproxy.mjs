@@ -29,6 +29,7 @@ export class WSProxyConnection {
   }
 
   async setup() {
+    logging.info(`setting up new wsproxy connection to ${this.hostname}:${this.port} with id ${this.conn_id}`);
     await this.ws.connect();
 
     //check that the destination host/ip is allowed

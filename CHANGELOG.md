@@ -1,3 +1,7 @@
+## v0.5.4 (11/29/26):
+- Handle invalid websocket frames on the server
+- Fix race condition with DNS lookup and stream closure
+
 ## v0.5.3 (11/6/26):
 - Fix packet parsing, flow control, and handshake bugs on the client and server
 - Fix DNS, IP filtering, hostname, and proxy URL handling on the server

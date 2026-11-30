@@ -1,6 +1,6 @@
 {
   "name": "@mercuryworkshop/wisp-js",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "A client and server for the Wisp protocol, written in Javascript",
   "repository": {
     "type": "git",
@@ -47,16 +47,16 @@
     "wisp-js-server": "src/bin/server_cli.mjs"
   },
   "dependencies": {
-    "bufferutil": "^4.1.0",
-    "commander": "^15.0.0",
+    "bufferutil": "^4.2.0",
+    "commander": "^15.1.0",
     "ipaddr.js": "^2.5.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.9",
-    "@babel/preset-env": "^8.0.7",
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
     "babel-loader": "^10.1.1",
-    "webpack": "^5.112.2",
-    "webpack-cli": "^7.2.3"
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
   }
 }
