@@ -32,9 +32,9 @@ function check_ip_range(ip, range) {
   return range.includes(ip.range());
 }
 
-//test if a hostname is valid under rfc 1123
+//test if a hostname is valid under rfc 1123, plus the underscores that dns and browsers allow
 export function is_valid_hostname(hostname) {
-  let label_regex = /^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$/i;
+  let label_regex = /^[a-z0-9_]([a-z0-9_-]{0,61}[a-z0-9_])?$/i;
   if (hostname.endsWith(".")) 
     hostname = hostname.slice(0, -1);
   if (hostname.length > 253 || hostname.length === 0)
