@@ -1,3 +1,6 @@
+## v0.5.5 (12/28/26):
+- Allow underscores in hostnames again
+
 ## v0.5.4 (11/29/26):
 - Handle invalid websocket frames on the server
 - Fix race condition with DNS lookup and stream closure
