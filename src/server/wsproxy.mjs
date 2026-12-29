@@ -6,7 +6,7 @@ import { NodeTCPSocket, lookup_ip } from "./net.mjs";
 
 import ipaddr from "ipaddr.js";
 
-const target_regex = /^(\[([\da-f:.]+)\]|[a-z0-9-.]+):(\d+)$/i;
+const target_regex = /^(\[([\da-f:.]+)\]|[a-z0-9_.-]+):(\d+)$/i;
 
 export class WSProxyConnection {
   constructor(ws, path) {
